@@ -1,0 +1,100 @@
+/*
+============================================================
+File Name  : 002_Insert_Customer.sql
+Module     : Customer
+Table      : customer.Customer
+Author     : Hervin
+Description: Inserts sample customer records.
+============================================================
+*/
+
+USE CoreBankingDB;
+GO
+
+INSERT INTO customer.Customer
+(
+    Customer_Number,
+    First_Name,
+    Middle_Name,
+    Last_Name,
+    Date_Of_Birth,
+    Gender_ID,
+    Customer_Type_ID,
+    KYC_Status_ID,
+    PAN_Number,
+    Aadhaar_Number,
+    Email,
+    Primary_Mobile
+)
+VALUES
+(
+    'CUST000000001',
+    N'Hervin',
+    NULL,
+    N'Selvakumar',
+    '2001-09-03',
+    1,
+    1,
+    2,
+    'ABCDE1234F',
+    '123456789012',
+    'hervin@example.com',
+    '9876543210'
+),
+(
+    'CUST000000002',
+    N'Rahul',
+    N'Kumar',
+    N'Sharma',
+    '1998-05-15',
+    1,
+    1,
+    2,
+    'BCDEF2345G',
+    '234567890123',
+    'rahul@example.com',
+    '9876543211'
+),
+(
+    'CUST000000003',
+    N'Priya',
+    NULL,
+    N'Krishnan',
+    '1995-11-20',
+    2,
+    1,
+    2,
+    'CDEFG3456H',
+    '345678901234',
+    'priya@example.com',
+    '9876543212'
+),
+(
+    'CUST000000004',
+    N'Arun',
+    N'Raj',
+    N'Kumar',
+    '1992-03-10',
+    1,
+    1,
+    1,
+    'DEFGH4567J',
+    '456789012345',
+    'arun@example.com',
+    '9876543213'
+),
+(
+    'CUST000000005',
+    N'Sneha',
+    NULL,
+    N'Reddy',
+    '1999-07-25',
+    2,
+    1,
+    2,
+    'EFGHI5678K',
+    '567890123456',
+    'sneha@example.com',
+    '9876543214'
+);
+GO

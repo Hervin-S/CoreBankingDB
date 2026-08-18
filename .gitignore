@@ -1,0 +1,32 @@
+# SQL Server / local files
+*.bak
+*.mdf
+*.ndf
+*.ldf
+
+# SSMS / Visual Studio temporary files
+.vs/
+*.user
+*.suo
+
+# OS files
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
+
+# Secrets / credentials
+.env
+.env.*
+*.secret
+
+# Python if used later
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Temporary files
+*.tmp
+*.temp
